@@ -16,11 +16,11 @@ public class Ejercicio01_AdivinaNumero {
         Scanner tcl = new Scanner(System.in);
         Random ale = new Random();
         int numAle = ale.nextInt(11);
-        int cont, resto;
+        int cont=0, resto;
         int numAdv = 0;
-        System.out.println("Numero de intentos");
+        System.out.print("Numero de intentos: ");
         int intentos = tcl.nextInt();
-        while(cont <= intentos){
+        while(cont < intentos){
             System.out.print("Adivina: ");
             numAdv = tcl.nextInt();
             cont ++;
@@ -35,10 +35,26 @@ public class Ejercicio01_AdivinaNumero {
             }
                        
         }
+        if (numAle != numAdv)
+            System.out.println("Game Over!!");
     }
 }
 
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+Numero de intentos: 4
+Adivina: 1
+No adivinaste
+Te quedan 3 intentos
+Adivina: 1
+No adivinaste
+Te quedan 2 intentos
+Adivina: 1
+No adivinaste
+Te quedan 1 intentos
+Adivina: 2
+No adivinaste
+Te quedan 0 intentos
+Game Over!!
+BUILD SUCCESSFUL (total time: 4 seconds)
  */

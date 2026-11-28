@@ -1,5 +1,6 @@
 /**
- * Ejercicio 02: "Serie numérica 1: Realice un programa Java que permita presentar en pantalla la siguiente secuencia: 1/10 2/11 3/12 4/13 5/14 6/15"
+ * Ejercicio 02: "Serie numérica 1: Realice un programa Java que permita 
+ * presentar en pantalla la siguiente secuencia: 1/10 2/11 3/12 4/13 5/14 6/15"
  * @author Diego Loaiza
  * @version 1.0
  */
